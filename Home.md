@@ -1,6 +1,6 @@
 # Welcome to the Wii Phone wiki!
-Here you can find everything you need to know about this app.
-Feel free to report bugs through the Issues page as well.
+Here you can find everything you need to know about this app./n
+Feel free to report bugs through the Issues page as well./n
 ~ Kaz
 
-# Check the sidebar on the right to start learning about Wii Phone.
+## Check the sidebar on the right to start learning about Wii Phone.
