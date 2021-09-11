@@ -15,7 +15,8 @@ In order to add a new app to your channel, hold a blank space:
 - Next, you have to choose the Icon animation. This is the animation that appears in the main menu, in the channel
     - If you know nothing about these animations, it's recommended you choose any of the Default ones (since they'll show the app's logo).
     - You can learn more about animations in 'todo add link'
-- Finally, you need to choose a Banner animation. This is the animation that shows up when you open a channel, in the big screen.\
+- Finally, you need to choose a Banner animation. This is the animation that shows up when you open a channel, in the big screen.
+
 And you're done!
 
 ## Other Main menu controls
