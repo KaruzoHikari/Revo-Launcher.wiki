@@ -9,7 +9,16 @@ If you click any of the channels, it'll show the banner, like in the Wii. And, b
 
 _Keep in mind that all of the pre-existing channels already open a related app (contacts, gallery, etc...). Same thing goes for the Disc Channel, but it'll only open if you have a certain app - it's a surprise!_
 
-## Main menu controls
+## Add new channels
+In order to add a new app to your channel, hold a blank space:
+- Once the popup opens, you'll have to choose the app linked to the channel (the one that will open when you start it)
+- Next, you have to choose the Icon animation. This is the animation that appears in the main menu, in the channel
+    - If you know nothing about these animations, it's recommended you choose any of the Default ones (since they'll show the app's logo).
+    - You can learn more about animations in <todo add link>
+- Finally, you need to choose a Banner animation. This is the animation that shows up when you open a channel, in the big screen.
+And you're done!
+
+## Other Main menu controls
 - If you use *2 fingers* on a channel, you can move it and even delete it.
 - Clicking the left / right arrows will change the grid
 - Clicking the Wii button will lead to the settings and the animation editor
