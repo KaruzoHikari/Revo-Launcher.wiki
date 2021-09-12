@@ -27,8 +27,7 @@ And you're done!
     - A single click will open your favorite messaging app
     - Holding it will let you change your messaging app
 
-## Why does the app appear when I click the Home button?
-### Make Wii Phone my default launcher
+## Make Wii Phone my default launcher
 Wii Phone is ready to be used as your default app launcher, if you wish to do it.
 For that, click the Wii button, and then "Wii Phone" -> "Set app as your launcher".
 
