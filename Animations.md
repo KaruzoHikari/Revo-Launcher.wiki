@@ -46,7 +46,9 @@ Here, you will find various fields:
 And finally, you have the "Edit Anim." button, that allows you to add various animations to the images.
 
 # Image animations
-The image animations can be created from the "Edit Anim." button. Clicking on the animation name will show a popup explaining what each animation does.
+The image animations can be created from the "Edit Anim." button.\
+Clicking on the animation name will show a popup explaining what each animation does.
+
 All animations have their own parameters, but the common ones are the following:
 - Start time
     - It shows when in the timeline *this specific animation* should start (so, if it's a movement animation, it specifies when the image should start moving)
