@@ -19,7 +19,7 @@ In order to add a new app to your channel, hold a blank space:
 
 And you're done!
 
-## Other Main menu controls
+## Main menu controls
 - If you use *2 fingers* on a channel, you can move it and even delete it.
 - Clicking the left / right arrows will change the grid
 - Clicking the Wii button will lead to the settings and the animation editor
