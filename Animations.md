@@ -9,7 +9,7 @@ Feel free to check the pre-created ones in order to learn more about them.
 When editing an animation, you can preview it by clicking "Preview" and then hitting the "Play" button.\
 Hint! You can also preview any of the animations in the animation list by holding their title.
 
-# Animation types
+# Channel Animation types
 ## Icon animations
 The icon animations are smaller than the banner animations, so it's okay if you use lower-quality images.
 
@@ -43,4 +43,25 @@ Here, you will find various fields:
         - Start time: 0 means it appears right when the animation starts, higher values makes the image appear later
         - End time: -1 means the image never disappears once it has spawned. Otherwise, specify a value (higher than the start time) for it to disappear 
 
-And finally, you have the  
+And finally, you have the "Edit Anim." button, that allows you to add various animations to the images.
+
+# Image animations
+The image animations can be created from the "Edit Anim." button. Clicking on the animation name will show a popup explaining what each animation does.
+All animations have their own parameters, but the common ones are the following:
+- Start time
+    - It shows when in the timeline *this specific animation* should start (so, if it's a movement animation, it specifies when the image should start moving)
+- End time
+    - It shows when in the timeline *this specific animation* should end (if it's a movement animation, it says when the image should end its movement)
+- Should loop?
+    - It's a boolean that lets you choose whether this animation should loop or not.
+    - This means that, once the animation finishes, it starts with the same parameters again, endlessly.
+    - Keep in mind that this will NOT reset the image to their previous state (so, if you want to create a back-and-forward movement, you'll need to do 2 different animations for them)
+- Loop delay
+    - If the checkbox above is marked, it says how much this animation should wait before starting again (so, once the animation ends, it waits a bit until the animation starts again)
+    - This is usually used to chain animations: If an animation should loop a movement forward from 1s-3s, and move backwards from 3s-5s, then you'll want to add a delay of 2s to each
+- Ease
+    - This option does NOT appear in every animation. It basically lets you tweak how fast the values will change throughout the animation.
+    - You can easily see all the eases in this page: https://easings.net/
+
+Finally, each animation will contain its own parameters (the movement animation will ask you where the animation should move, the rotation animation where it should rotate, the shadow animation asks where the shadow should be projected...).\
+If you do not know what some of them mean, try playing around with them! You can always preview what you're doing with the "Preview" -> "Play" buttons.
