@@ -31,7 +31,7 @@ Here, you will find various fields:
     - The image used for this Animated Image. Format is expected to be `.png`
 - Initial position, scale and rotation
     - It defines those initial values when the image appears in the animation (aka, when the start time is reached)
-    - _Note: The app's camera is ortographicm, which means the XY rotations won't change the look very much (it'll look like the image is squished, rather than rotated). The Z rotation will work as expected, though.
+    - _Note: The app's camera is ortographic, which means the XY rotations won't change the look very much (it'll look like the image is squished, rather than rotated). The Z rotation will work as expected, though._
 - Layer
     - The layer defines in which order all the animated images are gonna be drawn. Lower layers will push items to the background, while higher layers are gonna be pushed towards the foreground
     - Keep in mind this doesn't change the scale or position of the images, only the order they're drawn in
