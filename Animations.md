@@ -65,5 +65,6 @@ All animations have their own parameters, but the common ones are the following:
     - This option does NOT appear in every animation. It basically lets you tweak how fast the values will change throughout the animation.
     - You can easily see all the eases in this page: https://easings.net/
 
-Finally, each animation will contain its own parameters (the movement animation will ask you where the animation should move, the rotation animation where it should rotate, the shadow animation asks where the shadow should be projected...).\
+Finally, each animation will contain its own parameters (the movement animation will ask you where the animation should move, the rotation animation where it should rotate, the shadow animation asks where the shadow should be projected...).
+
 If you do not know what some of them mean, try playing around with them! You can always preview what you're doing with the "Preview" -> "Play" buttons.
