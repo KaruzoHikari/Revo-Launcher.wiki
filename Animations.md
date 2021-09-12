@@ -20,7 +20,7 @@ Banner animations usually take the whole phone screen, and play a sound when the
 
 Here you'll find a confusing option: "Should cache textures?". It's set to "true" by default, but if you're working with *really* high quality textures, or way too many textures, you might want to uncheck that (in order to prevent slower phones from crashing)
 
-# Animated Images
+# Images
 Every channel animation is formed from various images that perform different animations.
 
 If you click "Edit images" and scroll down, you'll find both "Add Image" and "Add App Icon".\
