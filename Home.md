@@ -1,8 +1,9 @@
 # Welcome to the Wii Phone wiki!
 Here you can find everything you need to know about this app.\
 You can download it for:
-- Android: [Play Store](https://play.google.com/store/apps/details?id=com.karuzohikari.wiiphone).
-- Windows: [Mediafire](https://bit.ly/Wii_Phone_Windows).
+- Windows: [Mediafire](https://karuzohikari.com/WiiPhone/Windows).
+- Android (Regular version - Recommended): [Play Store](https://karuzohikari.com/WiiPhone/Android).
+- Android (Launcher version): [Mediafire](https://karuzohikari.com/WiiPhone/AndroidLauncher).
 
 Feel free to report bugs through the Issues page as well.\
 ~ Kaz
