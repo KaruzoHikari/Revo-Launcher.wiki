@@ -1,4 +1,4 @@
-# My menu
+# Wii Phone's Wiki
 * [Home][home]
 * [Introduction][introduction]
 * [Animations][anims]
