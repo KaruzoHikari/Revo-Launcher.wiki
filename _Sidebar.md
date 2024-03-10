@@ -2,10 +2,10 @@
 ## [Home][home]
 ### [Introduction][introduction]
 ### [FAQ (Frequently Asked Questions)][faq]
-* [Animations][anims]
-* [Sharing and downloading animations][sharinganims]
-* [How do I connect my Wiimotes?][wiimotes]
-* [Help! I can't leave the app!][helpleave]
+### [Animations][anims]
+### [Sharing and downloading animations][sharinganims]
+### [How do I connect my Wiimotes?][wiimotes]
+### [Help! I can't leave the app!][helpleave]
 
 [home]: https://github.com/KaruzoHikari/Wii-Phone/wiki
 [introduction]: https://github.com/KaruzoHikari/Wii-Phone/wiki/1.-Introduction
