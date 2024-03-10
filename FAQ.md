@@ -2,9 +2,9 @@
 <details open>
   <summary>Here's a list of the most frequently asked questions of the app:</summary>
 
-- [How to set the app as my main launcher?](#how-to-set-the-app-as-my-main-launcher?)
+- [How to set the app as my main launcher?](#how-to-set-the-app-as-my-main-launcher)
 - [How to add new channels?](#how-to-add-new-channels)
-- [Which emulators can Wii Phone link to?](#which-emulators-can-wii-phone-link-to?)
+- [Which emulators can Wii Phone link to?](#which-emulators-can-wii-phone-link-to)
 </details>
 
 ## How to set the app as my main launcher?
