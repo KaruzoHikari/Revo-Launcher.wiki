@@ -1,0 +1,16 @@
+# My menu
+* [Home][home]
+* [Introduction][introduction]
+* [Animations][anims]
+* [Sharing and downloading animations][sharinganims]
+* [How do I connect my Wiimotes?][wiimotes]
+* [Help! I can't leave the app!][helpleave]
+* [FAQ (Frequently Asked Questions)][faq]
+
+[home]: https://github.com/KaruzoHikari/Wii-Phone/wiki
+[introduction]: https://github.com/KaruzoHikari/Wii-Phone/wiki/1.-Introduction
+[anims]: https://github.com/KaruzoHikari/Wii-Phone/wiki/2.-Animations
+[sharinganims]: https://github.com/KaruzoHikari/Wii-Phone/wiki/3.-Sharing-and-downloading-animations
+[wiimotes]: https://github.com/KaruzoHikari/Wii-Phone/wiki/5.-How-do-I-connect-my-Wiimotes%3F
+[helpleave]: https://github.com/KaruzoHikari/Wii-Phone/wiki/4.-Help!-I-can't-leave-the-app!
+[faq]: https://github.com/KaruzoHikari/Wii-Phone/wiki/FAQ
