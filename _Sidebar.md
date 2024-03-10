@@ -1,5 +1,5 @@
 # Wii Phone's Wiki
-* [Home][home]
+## [Home][home]
 * [Introduction][introduction]
 * [FAQ (Frequently Asked Questions)][faq]
 * [Animations][anims]
