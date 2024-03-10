@@ -4,8 +4,8 @@
 
 - [How to set the app as my main launcher?](#how-to-set-the-app-as-my-main-launcher?)
 - [How to add new channels?](#how-to-add-new-channels)
+- [Which emulators can Wii Phone link to?](#which-emulators-can-wii-phone-link-to?)
 </details>
-
 
 ## How to set the app as my main launcher?
 Click the Wii button, and then "Wii Phone" -> "Set app as your launcher".
@@ -17,3 +17,61 @@ In order to add a new app to your channel, hold a blank space:
     - If you know nothing about these animations, it's recommended you choose any of the Default ones (since they'll show the app's logo).
     - You can learn more about animations in [here](https://github.com/KaruzoHikari/Wii-Phone/wiki/2.-Animations).
 - Finally, you need to choose a Banner animation. This is the animation that shows up when you open a channel, in the big screen.
+
+## Which emulators can Wii Phone link to?
+First of all, you have to keep in mind that Wii Phone does -NOT- support game emulation in any way. It merely links a legal game backup of your own, with an external emulation application. Neither of them are, or will be, provided by the app.
+
+Wii Phone can link to any emulator if it supports direct-game-launch and you provide it the proper parameters. That being said, there's some emulators that Wii Phone supports out of the box, without you needing to setup any parameters.
+<details>
+  <summary>Here's the list of emulators pre-supported by Wii Phone:</summary>
+
+- Dolphin
+- Citra
+- MelonDS
+- DraStic
+- MyBoy + MyOldBoy
+- GBCoid
+- Mupen64 + Mupen64Pro
+- MAME
+- J2Me
+- SNEX9X
+- SuperRetro16
+- Nesoid
+- Gearoid
+- Gensoid
+- MasterGear
+- redream
+- Reicast
+- Flycast
+- uoYabause
+- YabaSanshiro 2
+- IrataJaguar
+- Ataroid
+- Real3DOPlayer
+- ColEm+
+- Speccy
+- fMSX
+- UAE4Droid
+- Yuzu
+- PPSSPP
+- AetherSX2 (not currently working)
+- Play!
+- ePSXe
+- FPseNG
+- FPse
+- DuckStation
+- <b>Robert Broglia's emulators:</b>
+  - NES.emu
+  - GBA.emu
+  - MD.emu
+  - 2600.emu
+  - GBC.emu
+  - Lynx.emu
+  - Swan.emu
+  - MSX.emu
+  - NGP.emu
+  - C64.emu
+  - PCE.emu
+  - NEO.emu
+
+</details>
