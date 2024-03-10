@@ -1,7 +1,10 @@
 # FAQ (Frequently Asked Questions)
-Here's a list of the most frequently asked questions of the app:
+<details open>
+  <summary>Here's a list of the most frequently asked questions of the app:</summary>
+
 - [How to set the app as my main launcher?](#how-to-set-the-app-as-my-main-launcher?)
 - [How to add new channels?](#how-to-add-new-channels)
+</details>
 
 
 ## How to set the app as my main launcher?
