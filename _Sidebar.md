@@ -1,7 +1,7 @@
 # Wii Phone's Wiki
 ## [Home][home]
-* [Introduction][introduction]
-* [FAQ (Frequently Asked Questions)][faq]
+### [Introduction][introduction]
+### [FAQ (Frequently Asked Questions)][faq]
 * [Animations][anims]
 * [Sharing and downloading animations][sharinganims]
 * [How do I connect my Wiimotes?][wiimotes]
