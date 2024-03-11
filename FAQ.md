@@ -23,7 +23,7 @@ First of all, you have to keep in mind that Wii Phone does -NOT- support game em
 
 Wii Phone can link to any emulator if it supports direct-game-launch and you provide it the proper parameters. That being said, there's some emulators that Wii Phone supports out of the box, without you needing to setup any parameters.
 <details>
-  <summary>Here's the list of emulators pre-supported by Wii Phone:</summary>
+  <summary>Click here to view the full list of emulators pre-supported by Wii Phone:</summary>
 
 - Dolphin
 - Citra
@@ -75,3 +75,21 @@ Wii Phone can link to any emulator if it supports direct-game-launch and you pro
   - NEO.emu
 
 </details>
+
+## Why is the app crashing in the background?
+// todo
+
+## Where's the iOS version?
+// todo
+
+## How do I switch from the Play Store version to the Launcher version?
+// todo
+
+## How do I know if my content was approved or rejected?
+// todo
+
+## Why was my content rejected?
+// todo
+
+## What can I do to help with Wii Phone's development?
+// todo
