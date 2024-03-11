@@ -40,7 +40,7 @@ Wii Phone can link to any emulator if it supports direct-game-launch and you pro
 - Gearoid
 - Gensoid
 - MasterGear
-- redream
+- redream (not currently working)
 - Reicast
 - Flycast
 - uoYabause
