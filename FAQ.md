@@ -78,7 +78,7 @@ Wii Phone can link to any emulator if it supports direct-game-launch and you pro
 </details>
 
 ## ► Why is the app crashing in the background?
-Because of the nature of the app (animations with multiple assets playing constantly), Wii Phone takes up more RAM than a regular launcher. In recent Android versions, the app gets closed in the background by the system as an optimization, being more or less aggressive depending on the vendor.
+Because of the nature of the app (animations with multiple assets, some of them playing constantly), Wii Phone takes up more RAM than a regular launcher. In recent Android versions, the app gets closed in the background by the system as an optimization, being more or less aggressive depending on the vendor.
 You can try two things:
 - Enable "Low memory" mode in Wii Phone settings.
 - Disable the battery optimizations for this app. You can find more info about this problem here: https://dontkillmyapp.com/
