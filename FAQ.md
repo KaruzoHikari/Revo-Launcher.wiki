@@ -8,7 +8,7 @@
 - [Why is the app crashing in the background?](#why-is-the-app-crashing-in-the-background)
 </details>
 
-## ► How to set the app as my main launcher?
+## ►How to set the app as my main launcher?
 Click the Wii button, and then "Wii Phone" -> "Set app as your launcher".
 
 ## How to add new channels?
