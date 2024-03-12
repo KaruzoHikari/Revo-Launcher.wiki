@@ -6,6 +6,7 @@
 - [How to add new channels?](#-how-to-add-new-channels)
 - [Which emulators can Wii Phone link to?](#-which-emulators-can-wii-phone-link-to)
 - [Why is the app crashing in the background?](#-why-is-the-app-crashing-in-the-background)
+- [How can I open the debug console?](#-how-can-i-open-the-debug-console)
 </details>
 
 ## ► How to set the app as my main launcher?
@@ -97,3 +98,7 @@ You can try two things:
 
 ## ► What can I do to help with Wii Phone's development?
 // todo
+
+## ► How can I open the debug console?
+You have to hold the "version text" for 5 seconds, same thing for closing it. This text is found in the Wii Phone settings, on the bottom right. It reads "Wii Phone vX.X".
+The debug console shows all the info that Wii Phone is logging. Most of them are just regular messages, but sometimes you can also find warnings and errors here. If something is not working as expected when doing something, feel free to check the console! If a weird warning or errors gets logged, sending me a screenshot along with the repro steps will help me even more :)
