@@ -5,6 +5,7 @@
 - [How to set the app as my main launcher?](#how-to-set-the-app-as-my-main-launcher)
 - [How to add new channels?](#how-to-add-new-channels)
 - [Which emulators can Wii Phone link to?](#which-emulators-can-wii-phone-link-to)
+- [Why is the app crashing in the background?](#why-is-the-app-crashing-in-the-background)
 </details>
 
 ## How to set the app as my main launcher?
