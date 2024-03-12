@@ -2,16 +2,16 @@
 <details open>
   <summary>Here's a list of the most frequently asked questions of the app:</summary>
 
-- [How to set the app as my main launcher?](#how-to-set-the-app-as-my-main-launcher)
-- [How to add new channels?](#how-to-add-new-channels)
-- [Which emulators can Wii Phone link to?](#which-emulators-can-wii-phone-link-to)
-- [Why is the app crashing in the background?](#why-is-the-app-crashing-in-the-background)
+- [How to set the app as my main launcher?](#-how-to-set-the-app-as-my-main-launcher)
+- [How to add new channels?](#-how-to-add-new-channels)
+- [Which emulators can Wii Phone link to?](#-which-emulators-can-wii-phone-link-to)
+- [Why is the app crashing in the background?](#-why-is-the-app-crashing-in-the-background)
 </details>
 
 ## ► How to set the app as my main launcher?
 Click the Wii button, and then "Wii Phone" -> "Set app as your launcher".
 
-## How to add new channels?
+## ► How to add new channels?
 In order to add a new app to your channel, hold a blank space:
 - Once the popup opens, you'll have to choose the action linked to the channel (opening an app, a game, a link...)
 - Next, you have to choose the Icon animation. This is the animation that appears in the main menu, in the channel.
@@ -19,7 +19,7 @@ In order to add a new app to your channel, hold a blank space:
     - You can learn more about animations in [here](https://github.com/KaruzoHikari/Wii-Phone/wiki/2.-Animations).
 - Finally, you need to choose a Banner animation. This is the animation that shows up when you open a channel, in the big screen.
 
-## Which emulators can Wii Phone link to?
+## ► Which emulators can Wii Phone link to?
 First of all, you have to keep in mind that Wii Phone does -NOT- support game emulation in any way. It merely links a legal game backup of your own, with an external emulation application. Neither of them are, or will be, provided by the app.
 
 Wii Phone can link to any emulator if it supports direct-game-launch and you provide it the proper parameters. That being said, there's some emulators that Wii Phone supports out of the box, without you needing to setup any parameters.
@@ -77,23 +77,23 @@ Wii Phone can link to any emulator if it supports direct-game-launch and you pro
 
 </details>
 
-## Why is the app crashing in the background?
+## ► Why is the app crashing in the background?
 Because of the nature of the app (animations with multiple assets playing constantly), Wii Phone takes up more RAM than a regular launcher. In recent Android versions, the app gets closed in the background by the system as an optimization, being more or less aggressive depending on the vendor.
 You can try two things:
 - Enable "Low memory" mode in Wii Phone settings.
 - Disable the battery optimizations for this app. You can find more info about this problem here: https://dontkillmyapp.com/
 
-## Where's the iOS version?
+## ► Where's the iOS version?
 // todo
 
-## How do I switch from the Play Store version to the Launcher version?
+## ► How do I switch from the Play Store version to the Launcher version?
 // todo
 
-## How do I know if my content was approved or rejected?
+## ► How do I know if my content was approved or rejected?
 // todo
 
-## Why was my content rejected?
+## ► Why was my content rejected?
 // todo
 
-## What can I do to help with Wii Phone's development?
+## ► What can I do to help with Wii Phone's development?
 // todo
