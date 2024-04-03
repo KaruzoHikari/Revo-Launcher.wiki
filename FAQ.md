@@ -23,9 +23,9 @@ In order to add a new app to your channel, hold a blank space:
 ## ► Which emulators can Revo Launcher link to?
 First of all, you have to keep in mind that Revo Launcher does -NOT- support game emulation in any way. It merely links a legal game backup of your own, with an external emulation application. Neither of them are, or will be, provided by the app.
 
-Revo Launcher can link to any emulator if it supports direct-game-launch and you provide it the proper parameters. That being said, there's some emulators that Wii Phone supports out of the box, without you needing to setup any parameters.
+Revo Launcher can link to any emulator if it supports direct-game-launch and you provide it the proper parameters. That being said, there's some emulators that Revo Launcher supports out of the box, without you needing to setup any parameters.
 <details>
-  <summary>Click here to view the full list of emulators pre-supported by Wii Phone:</summary>
+  <summary>Click here to view the full list of emulators pre-supported by Revo Launcher:</summary>
 
 - Dolphin
 - Citra
@@ -81,7 +81,7 @@ Revo Launcher can link to any emulator if it supports direct-game-launch and you
 ## ► Why is the app crashing in the background?
 Because of the nature of the app (animations with multiple assets, some of them playing constantly), Revo Launcher takes up more RAM than a regular launcher. In recent Android versions, the app gets closed in the background by the system as an optimization, being more or less aggressive depending on the vendor.
 You can try two things:
-- Enable "Low memory" mode in Wii Phone settings.
+- Enable "Low memory" mode in Revo Launcher settings.
 - Disable the battery optimizations for this app. You can find more info about this problem here: https://dontkillmyapp.com/
 
 ## ► Where's the iOS version?
