@@ -4,7 +4,7 @@
 
 - [How to set the app as my main launcher?](#-how-to-set-the-app-as-my-main-launcher)
 - [How to add new channels?](#-how-to-add-new-channels)
-- [Which emulators can Wii Phone link to?](#-which-emulators-can-wii-phone-link-to)
+- [Which emulators can Revo Launcher link to?](#-which-emulators-can-revo-launcher-link-to)
 - [Why is the app crashing in the background?](#-why-is-the-app-crashing-in-the-background)
 - [How can I open the debug console?](#-how-can-i-open-the-debug-console)
 </details>
@@ -20,7 +20,7 @@ In order to add a new app to your channel, hold a blank space:
     - You can learn more about animations in [here](https://github.com/KaruzoHikari/Revo-Launcher/wiki/2.-Animations).
 - Finally, you need to choose a Banner animation. This is the animation that shows up when you open a channel, in the big screen.
 
-## ► Which emulators can Wii Phone link to?
+## ► Which emulators can Revo Launcher link to?
 First of all, you have to keep in mind that Revo Launcher does -NOT- support game emulation in any way. It merely links a legal game backup of your own, with an external emulation application. Neither of them are, or will be, provided by the app.
 
 Revo Launcher can link to any emulator if it supports direct-game-launch and you provide it the proper parameters. That being said, there's some emulators that Wii Phone supports out of the box, without you needing to setup any parameters.
