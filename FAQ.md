@@ -10,7 +10,7 @@
 </details>
 
 ## ► How to set the app as my main launcher?
-Click the Wii button, and then "Revo Launcher" -> "Set app as your launcher".
+Click the Revo button, and then "Revo Launcher" -> "Set app as your launcher".
 
 ## ► How to add new channels?
 In order to add a new app to your channel, hold a blank space:
