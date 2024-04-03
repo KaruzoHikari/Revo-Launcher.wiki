@@ -1,4 +1,4 @@
-# Welcome to the Wii Phone wiki!
+# Welcome to the Revo Launcher wiki!
 Here you can find everything you need to know about this app.\
 You can download it for:
 - Windows: [Mediafire](https://karuzohikari.com/WiiPhone/Windows).
