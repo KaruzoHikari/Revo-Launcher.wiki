@@ -5,4 +5,4 @@ Here you can find everything you need to know about this app.\
 Feel free to report bugs through the Issues page as well.\
 ~ Kaz
 
-## Check the sidebar on the right to start learning about Wii Phone.
+## Check the sidebar on the right to start learning about Revo Launcher.
