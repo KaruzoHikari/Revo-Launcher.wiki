@@ -4,6 +4,7 @@
 
 - [How to set the app as my main launcher?](#-how-to-set-the-app-as-my-main-launcher)
 - [How to add new channels?](#-how-to-add-new-channels)
+- [Where is my data stored?](#-where-is-my-data-stored)
 - [Which emulators can Revo Launcher link to?](#-which-emulators-can-revo-launcher-link-to)
 - [Why is the app crashing in the background?](#-why-is-the-app-crashing-in-the-background)
 - [How can I open the debug console?](#-how-can-i-open-the-debug-console)
@@ -19,6 +20,12 @@ In order to add a new app to your channel, hold a blank space:
     - If you know nothing about these animations, it's recommended you choose any of the Default ones (since they'll show the app's logo).
     - You can learn more about animations in [here](https://github.com/KaruzoHikari/Revo-Launcher/wiki/2.-Animations).
 - Finally, you need to choose a Banner animation. This is the animation that shows up when you open a channel, in the big screen.
+
+## ► Where is my data stored?
+Your Revo Launcher data (including channels, themes and animations) is stored in the following paths:
+ - Android (Play Store version): `Internal Storage\Android\data\com.karuzohikari.wiiphone\files\`
+ - Android (GitHub version): `Internal Storage\Android\data\com.karuzohikari.wiiphonelauncher\files\`
+ - Windows: `C:\Users\<Your User>\AppData\LocalLow\KaruzoHikari\Revo Launcher\`
 
 ## ► Which emulators can Revo Launcher link to?
 First of all, you have to keep in mind that Revo Launcher does -NOT- support game emulation in any way. It merely links a legal game backup of your own, with an external emulation application. Neither of them are, or will be, provided by the app.
